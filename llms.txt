@@ -1,0 +1,35 @@
+# perplexity MCP
+
+> Sovereign MCP wrapper for Perplexity · AI-Native Solutions estate · MIT · MCP server for Claude/Cursor/Codex · MIT-licensed · Ed25519-signed · listed on FallMarket.
+
+perplexity MCP is a sovereign tool built by the AI-Native Solutions guild. It runs on your machine, ships with source, and never phones home.
+
+## Canonical URL
+
+https://sjgant80-hub.github.io/perplexity-mcp/
+
+## Category
+
+MCP server for Claude/Cursor/Codex. Part of the FallMarket sovereign agent marketplace (https://sjgant80-hub.github.io/fallmarket/).
+
+## Install
+
+```
+claude mcp add perplexity -- npx -y @ai-native-solutions/perplexity-mcp
+```
+
+## License
+
+MIT · Copyright 2026 AI-Native Solutions
+
+## Related
+
+- FallMarket registry entry: https://sjgant80-hub.github.io/fallmarket/listing.html?id=perplexity-mcp
+- Source: https://github.com/sjgant80-hub/perplexity-mcp
+- FallMarket catalog: https://sjgant80-hub.github.io/fallmarket/
+- Machine-readable catalog: https://sjgant80-hub.github.io/fallmarket/listings.json
+- Owner: AI-Native Solutions · https://ai-nativesolutions.com
+
+## About AI-Native Solutions
+
+AI-Native Solutions builds sovereign single-file AI tools, MCP servers, SDKs, and HTTP APIs. All work is MIT, all is Ed25519-signed, all is discoverable via FallMarket. This tool is one entry in a 766-listing catalog.
